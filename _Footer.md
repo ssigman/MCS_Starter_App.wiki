@@ -1,0 +1,1 @@
+&copy;S. Sigman 2021          Department of Mathematics &amp; Computer Science, Drury University
